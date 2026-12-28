@@ -65,4 +65,14 @@ Seeded via `DatabaseSeeder`:
 - **Submit invalid project:** Empty title submission displays `"Please provide a project title."` from `PortfolioItemRequest` and saves no record.
 - **Owner access check:** Signed-out visitors redirect to `/login`; signed-in non-owners (`guest@example.com`) receive `403 Forbidden`.
 - **Responsive layout:** Verified in Playwright browser (`1280x800`) and feature tests (`TrixiPortfolioTest` + starter kit suite: 33 passed, 130 assertions).
-- **Screenshots:** *(Capture screenshots of `/` and `/admin/projects` locally via `php artisan serve` when preparing your final submission.)*
+
+---
+
+## Screenshots
+
+### Public Portfolio (`/`)
+![Public Portfolio Hero](docs/screenshots/public-portfolio-hero.png)
+![Public Portfolio Projects](docs/screenshots/public-portfolio-projects.png)
+
+### Admin Dashboard — Manage Projects (`/admin/projects`)
+![Manage Projects](docs/screenshots/manage-projects.png)
